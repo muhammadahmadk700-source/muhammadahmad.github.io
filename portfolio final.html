@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Muhammad Ahmad – SEO Link Building & Guest Posting Expert. 4+ years experience. DR50+ backlinks, content writing, press releases, organic growth. Based in UK.">
+<title>Muhammad Ahmad | SEO & Link Building Expert</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  /* ===== LIGHT THEME (DEFAULT) ===== */
+  :root {
+    --bg: #f5f7f5;
+    --bg2: #eef2ee;
+    --bg3: #e4ebe4;
+    --accent: #1a7a2e;
+    --accent2: #22a03c;
+    --accent-light: rgba(26,122,46,0.08);
+    --accent-border: rgba(26,122,46,0.2);
+    --text: #0f1f12;
+    --muted: #5a7060;
+    --border: rgba(0,0,0,0.07);
+    --card: rgba(255,255,255,0.7);
+    --card-solid: #ffffff;
+    --shadow: 0 4px 24px rgba(0,0,0,0.06);
+    --font-display: 'Fraunces', serif;
+    --font-body: 'DM Sans', sans-serif;
+  }
+
+  /* ===== DARK THEME ===== */
+  [data-theme="dark"] {
+    --bg: #0a0a0f;
+    --bg2: #111118;
+    --bg3: #16161f;
+    --accent: #7cfc8a;
+    --accent2: #4af0a0;
+    --accent-light: rgba(124,252,138,0.08);
+    --accent-border: rgba(124,252,138,0.2);
+    --text: #f0ede8;
+    --muted: #8a8890;
+    --border: rgba(255,255,255,0.07);
+    --card: rgba(255,255,255,0.03);
+    --card-solid: #16161f;
+    --shadow: 0 4px 24px rgba(0,0,0,0.3);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+    transition: background 0.4s ease, color 0.4s ease;
+  }
+
+  /* NOISE OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.3;
+  }
+
+  /* ===== DARK/LIGHT TOGGLE ===== */
+  .theme-toggle {
+    width: 44px; height: 24px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.3s;
+    flex-shrink: 0;
+    outline: none;
+  }
+  .theme-toggle::after {
+    content: '';
+    position: absolute;
+    left: 3px; top: 3px;
+    width: 16px; height: 16px;
+    border-radius: 50%;
+    background: var(--accent);
+    transition: transform 0.3s, background 0.3s;
+  }
+  [data-theme="dark"] .theme-toggle::after { transform: translateX(20px); }
+  .theme-toggle-wrap {
+    display: flex; align-items: center; gap: 0.5rem;
+    font-size: 0.75rem; color: var(--muted);
+  }
+
+  /* FLOATING PARTICLES */
+  #particles-canvas {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.5;
+  }
+
+  /* CURSOR GLOW */
+  .cursor-glow {
+    position: fixed;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--accent-light) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+    transform: translate(-50%, -50%);
+    transition: opacity 0.3s;
+  }
+
+  /* SCROLL PROGRESS BAR */
+  #scroll-progress {
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2));
+    z-index: 200;
+    width: 0%;
+    transition: width 0.1s linear;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    z-index: 100;
+    padding: 1.25rem 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(245,247,245,0.88);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    transition: background 0.4s;
+  }
+  [data-theme="dark"] nav { background: rgba(10,10,15,0.88); }
+  .nav-right { display: flex; align-items: center; gap: 1.25rem; }
+  .nav-logo {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--accent);
+    letter-spacing: -0.02em;
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 2rem; list-style: none; }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--text); }
+  .nav-cta {
+    background: var(--accent);
+    color: #0a0a0f;
+    padding: 0.5rem 1.25rem;
+    border-radius: 100px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: opacity 0.2s;
+  }
+  .nav-cta:hover { opacity: 0.85; }
+
+  /* HERO */
+  #hero {
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 8rem 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-glow {
+    position: absolute;
+    width: 600px; height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(124,252,138,0.08) 0%, transparent 70%);
+    top: 50%; left: 50%;
+    transform: translate(-50%, -60%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 780px;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: rgba(124,252,138,0.08);
+    border: 1px solid rgba(124,252,138,0.2);
+    border-radius: 100px;
+    padding: 0.35rem 1rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 2rem;
+  }
+  .hero-tag::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:0.5;transform:scale(1.3)} }
+
+  .hero-name {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 8vw, 6rem);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin-bottom: 0.5rem;
+    color: var(--text);
+  }
+  .hero-name em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+  }
+  .hero-title {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    color: var(--muted);
+    font-weight: 300;
+    margin-bottom: 2rem;
+    letter-spacing: 0.02em;
+  }
+  .hero-desc {
+    font-size: 1rem;
+    color: rgba(240,237,232,0.7);
+    max-width: 520px;
+    margin: 0 auto 3rem;
+    line-height: 1.8;
+  }
+  .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+  .btn-primary {
+    background: var(--accent);
+    color: #0a0a0f;
+    padding: 0.8rem 2rem;
+    border-radius: 100px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: transform 0.2s, opacity 0.2s;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .btn-primary:hover { transform: translateY(-2px); opacity: 0.9; }
+  .btn-secondary {
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 0.8rem 2rem;
+    border-radius: 100px;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: border-color 0.2s, background 0.2s;
+    display: inline-flex; align-items: center; gap: 0.5rem;
+  }
+  .btn-secondary:hover { border-color: rgba(255,255,255,0.2); background: var(--card); }
+
+  .hero-stats {
+    display: flex; gap: 3rem; justify-content: center;
+    margin-top: 4rem;
+    padding-top: 3rem;
+    border-top: 1px solid var(--border);
+  }
+  .stat-item { text-align: center; }
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+    display: block;
+  }
+  .stat-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+  /* SECTIONS */
+  section { padding: 6rem 2rem; position: relative; z-index: 1; }
+  .section-inner { max-width: 1000px; margin: 0 auto; }
+  .section-label {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+    font-weight: 500;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    color: var(--text);
+  }
+  .section-title em { font-style: italic; font-weight: 300; color: var(--accent); }
+
+  /* DIVIDER */
+  .divider { border: none; border-top: 1px solid var(--border); margin: 0 2rem; }
+
+  /* ABOUT */
+  #about { background: var(--bg2); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
+  .about-text p { color: var(--muted); margin-bottom: 1.2rem; font-size: 0.97rem; line-height: 1.85; }
+  .about-details { display: flex; flex-direction: column; gap: 1.5rem; }
+  .detail-card {
+    background: var(--card-solid);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem;
+    box-shadow: var(--shadow);
+  }
+  .detail-card h4 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.75rem; }
+  .detail-card p { font-size: 0.95rem; color: var(--text); }
+  .detail-card strong { color: var(--accent); }
+  .edu-badge {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    background: var(--accent-light);
+    border: 1px solid var(--accent-border);
+    border-radius: 8px;
+    padding: 0.6rem 1rem;
+    font-size: 0.85rem;
+    color: var(--accent);
+    margin-top: 0.5rem;
+  }
+  .results-list { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+  .results-list li { display: flex; align-items: center; gap: 0.6rem; font-size: 0.9rem; color: var(--text); }
+  .results-list li::before { content: '✓'; color: var(--accent); font-weight: 700; flex-shrink: 0; }
+
+  /* SKILLS */
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+  .skill-card {
+    background: var(--card-solid);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.75rem;
+    transition: border-color 0.2s, transform 0.3s, box-shadow 0.3s;
+    box-shadow: var(--shadow);
+  }
+  .skill-card:hover { border-color: var(--accent-border); transform: translateY(-5px); box-shadow: 0 12px 40px rgba(26,122,46,0.1); }
+  [data-theme="dark"] .skill-card:hover { box-shadow: 0 12px 40px rgba(124,252,138,0.07); }
+  .skill-icon { font-size: 1.5rem; margin-bottom: 1rem; }
+  .skill-card h3 { font-size: 1rem; font-weight: 500; margin-bottom: 1rem; color: var(--text); }
+  .skill-tag {
+    display: inline-block;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 0.3rem 0.8rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin: 0.25rem;
+    transition: background 0.2s, color 0.2s;
+  }
+  .skill-card:hover .skill-tag { background: var(--accent-light); color: var(--accent); }
+
+  /* EXPERIENCE */
+  #experience { background: var(--bg2); }
+  .timeline { position: relative; padding-left: 2rem; margin-top: 3rem; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 8px; bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--accent), transparent);
+  }
+  .timeline-item { position: relative; margin-bottom: 3rem; padding-left: 2rem; }
+  .timeline-dot {
+    position: absolute;
+    left: -2.4rem; top: 6px;
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px rgba(124,252,138,0.15);
+  }
+  .timeline-date { font-size: 0.78rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 0.5rem; }
+  .timeline-role { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; margin-bottom: 0.25rem; color: var(--text); }
+  .timeline-company { font-size: 0.9rem; color: var(--muted); margin-bottom: 1rem; }
+  .timeline-desc p { font-size: 0.95rem; color: var(--text); line-height: 1.9; font-weight: 400; background: var(--card-solid); border: 1px solid var(--accent-border); border-left: 3px solid var(--accent); border-radius: 10px; padding: 1.2rem 1.4rem; margin-top: 0.5rem; box-shadow: var(--shadow); }
+
+  /* SERVICES */
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+  .service-card {
+    background: var(--card-solid);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.2s, transform 0.3s, box-shadow 0.3s;
+    box-shadow: var(--shadow);
+  }
+  .service-card:hover { border-color: var(--accent-border); transform: translateY(-5px); box-shadow: 0 16px 40px rgba(26,122,46,0.1); }
+  [data-theme="dark"] .service-card:hover { box-shadow: 0 16px 40px rgba(124,252,138,0.06); }
+  .service-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--accent), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .service-card:hover::after { opacity: 1; }
+  .service-num { font-family: var(--font-display); font-size: 3rem; font-weight: 700; color: var(--accent-light); line-height: 1; margin-bottom: 1rem; opacity: 0.4; }
+  [data-theme="dark"] .service-num { color: rgba(124,252,138,0.08); opacity: 1; }
+  .service-card h3 { font-size: 1.05rem; font-weight: 500; margin-bottom: 0.75rem; color: var(--text); }
+  .service-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.7; }
+
+  /* CONTACT */
+  #contact { background: var(--bg2); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; margin-top: 3rem; align-items: start; }
+  .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+  .contact-item { display: flex; align-items: center; gap: 1rem; }
+  .contact-icon {
+    width: 42px; height: 42px;
+    border-radius: 10px;
+    background: var(--accent-light);
+    border: 1px solid var(--accent-border);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+  }
+  .contact-item-text { font-size: 0.88rem; color: var(--muted); }
+  .contact-item-text strong { display: block; font-weight: 500; color: var(--text); font-size: 0.9rem; }
+  .contact-item-text a { color: var(--accent); text-decoration: none; }
+  .contact-item-text a:hover { text-decoration: underline; }
+
+  .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+  .form-group label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+  .form-group input, .form-group textarea {
+    background: var(--card-solid);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+    resize: vertical;
+    box-shadow: var(--shadow);
+  }
+  .form-group input:focus, .form-group textarea:focus { border-color: var(--accent-border); box-shadow: 0 0 0 3px var(--accent-light); }
+  .form-group input::placeholder, .form-group textarea::placeholder { color: var(--muted); }
+  .form-submit {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 0.85rem 2rem;
+    border-radius: 100px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: var(--font-body);
+    transition: opacity 0.2s, transform 0.2s, box-shadow 0.2s;
+    align-self: flex-start;
+  }
+  [data-theme="dark"] .form-submit { color: #0a0a0f; }
+  .form-submit:hover { opacity: 0.85; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(26,122,46,0.3); }
+
+  /* FOOTER */
+  footer {
+    padding: 3rem 2rem;
+    border-top: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 1rem;
+    position: relative; z-index: 1;
+  }
+  footer p { font-size: 0.8rem; color: var(--muted); }
+  .footer-links { display: flex; gap: 1.5rem; }
+  .footer-links a { color: var(--muted); text-decoration: none; font-size: 0.8rem; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--text); }
+
+  /* STATS COUNTER */
+  #stats { background: var(--bg); padding: 4rem 2rem; }
+  .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; margin-top: 2rem; }
+  .stat-card { background: var(--card-solid); border: 1px solid var(--border); border-radius: 16px; padding: 2rem 1.5rem; text-align: center; transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s; box-shadow: var(--shadow); }
+  .stat-card:hover { border-color: var(--accent-border); transform: translateY(-5px); box-shadow: 0 12px 32px rgba(26,122,46,0.1); }
+  [data-theme="dark"] .stat-card:hover { box-shadow: 0 12px 32px rgba(124,252,138,0.07); }
+  .stat-card-num { font-family: var(--font-display); font-size: 2.8rem; font-weight: 700; color: var(--accent); line-height: 1; display: block; margin-bottom: 0.5rem; }
+  .stat-card-label { font-size: 0.82rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+  /* PROJECTS */
+  #projects { background: var(--bg2); }
+  .projects-filter { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
+  .filter-btn { background: var(--card-solid); border: 1px solid var(--border); color: var(--muted); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.82rem; cursor: pointer; font-family: var(--font-body); transition: all 0.2s; box-shadow: var(--shadow); }
+  .filter-btn.active, .filter-btn:hover { background: var(--accent-light); border-color: var(--accent-border); color: var(--accent); }
+  .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1.5rem; }
+  .project-card { background: var(--card-solid); border: 1px solid var(--border); border-radius: 16px; padding: 1.75rem; transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s; display: flex; flex-direction: column; gap: 1rem; box-shadow: var(--shadow); }
+  .project-card:hover { border-color: var(--accent-border); transform: translateY(-5px); box-shadow: 0 16px 40px rgba(26,122,46,0.1); }
+  [data-theme="dark"] .project-card:hover { box-shadow: 0 16px 40px rgba(124,252,138,0.06); }
+  .project-top { display: flex; justify-content: space-between; align-items: flex-start; }
+  .project-badge { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.25rem 0.75rem; border-radius: 100px; background: var(--accent-light); color: var(--accent); border: 1px solid var(--accent-border); }
+  .project-icon { font-size: 1.8rem; }
+  .project-card h3 { font-size: 1rem; font-weight: 500; color: var(--text); }
+  .project-card p { font-size: 0.87rem; color: var(--muted); line-height: 1.7; flex: 1; }
+  .project-tags { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .project-tag { font-size: 0.72rem; padding: 0.2rem 0.6rem; border-radius: 100px; background: var(--bg2); color: var(--muted); border: 1px solid var(--border); }
+  .project-results { background: var(--accent-light); border: 1px solid var(--accent-border); border-radius: 10px; padding: 0.75rem 1rem; font-size: 0.82rem; color: var(--accent); }
+  .project-results strong { display: block; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem; color: var(--muted); }
+
+  /* PRICING */
+  #pricing { background: var(--bg); }
+  .pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
+  .pricing-card { background: var(--card-solid); border: 1px solid var(--border); border-radius: 20px; padding: 2rem; display: flex; flex-direction: column; gap: 1.25rem; transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s; position: relative; box-shadow: var(--shadow); }
+  .pricing-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(26,122,46,0.12); }
+  [data-theme="dark"] .pricing-card:hover { box-shadow: 0 20px 50px rgba(0,0,0,0.4); }
+  .pricing-card.popular { border-color: var(--accent-border); background: linear-gradient(135deg, var(--card-solid), var(--accent-light)); }
+  .popular-badge { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); background: var(--accent); color: #fff; font-size: 0.72rem; font-weight: 500; padding: 0.25rem 1rem; border-radius: 100px; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.05em; }
+  [data-theme="dark"] .popular-badge { color: #0a0a0f; }
+  .pricing-name { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
+  .pricing-price { font-family: var(--font-display); font-size: 2.8rem; font-weight: 700; color: var(--text); line-height: 1; }
+  .pricing-price span { font-size: 1rem; font-weight: 300; color: var(--muted); }
+  .pricing-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+  .pricing-features { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; flex: 1; }
+  .pricing-features li { display: flex; align-items: center; gap: 0.6rem; font-size: 0.87rem; color: var(--text); }
+  .pricing-features li::before { content: '✓'; color: var(--accent); font-weight: 700; flex-shrink: 0; }
+  .pricing-features li.no::before { content: '✕'; color: var(--muted); }
+  .pricing-features li.no { color: var(--muted); }
+  .pricing-btn { display: block; text-align: center; padding: 0.8rem; border-radius: 100px; font-size: 0.88rem; font-weight: 500; text-decoration: none; border: 1px solid var(--border); color: var(--text); transition: all 0.25s; margin-top: auto; }
+  .pricing-card.popular .pricing-btn { background: var(--accent); color: #fff; border-color: var(--accent); }
+  [data-theme="dark"] .pricing-card.popular .pricing-btn { color: #0a0a0f; }
+  .pricing-btn:hover { border-color: var(--accent-border); background: var(--accent-light); color: var(--accent); }
+  .pricing-card.popular .pricing-btn:hover { opacity: 0.88; background: var(--accent); }
+
+  /* FAQ */
+  #faq { background: var(--bg2); }
+  .faq-list { display: flex; flex-direction: column; gap: 1rem; margin-top: 3rem; max-width: 750px; }
+  .faq-item { background: var(--card-solid); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; transition: border-color 0.2s, box-shadow 0.2s; box-shadow: var(--shadow); }
+  .faq-item.open { border-color: var(--accent-border); box-shadow: 0 4px 20px rgba(26,122,46,0.08); }
+  .faq-q { width: 100%; background: none; border: none; color: var(--text); font-family: var(--font-body); font-size: 0.95rem; font-weight: 400; padding: 1.25rem 1.5rem; text-align: left; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; transition: color 0.2s; }
+  .faq-item.open .faq-q { color: var(--accent); }
+  .faq-arrow { flex-shrink: 0; font-size: 1.1rem; transition: transform 0.3s; }
+  .faq-item.open .faq-arrow { transform: rotate(45deg); }
+  .faq-a { padding: 0 1.5rem; max-height: 0; overflow: hidden; transition: max-height 0.35s ease, padding 0.35s ease; font-size: 0.9rem; color: var(--muted); line-height: 1.8; }
+  .faq-item.open .faq-a { max-height: 300px; padding: 0 1.5rem 1.25rem; }
+
+  /* WHATSAPP */
+  .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; width: 56px; height: 56px; border-radius: 50%; background: #25d366; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; text-decoration: none; box-shadow: 0 4px 20px rgba(37,211,102,0.4); z-index: 999; transition: transform 0.2s, box-shadow 0.2s; animation: wa-bounce 2s ease-in-out 3s 3; }
+  .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 28px rgba(37,211,102,0.55); }
+  @keyframes wa-bounce { 0%,100%{transform:scale(1)} 50%{transform:scale(1.15)} }
+  .whatsapp-tooltip { position: absolute; right: 68px; top: 50%; transform: translateY(-50%); background: var(--card-solid); border: 1px solid var(--border); color: var(--text); font-size: 0.8rem; white-space: nowrap; padding: 0.4rem 0.8rem; border-radius: 8px; opacity: 0; pointer-events: none; transition: opacity 0.2s; box-shadow: var(--shadow); }
+  .whatsapp-float:hover .whatsapp-tooltip { opacity: 1; }
+
+  /* ===== ENHANCED ANIMATIONS ===== */
+  /* Fade up */
+  .fade-up { opacity: 0; transform: translateY(40px); transition: opacity 0.75s cubic-bezier(0.16,1,0.3,1), transform 0.75s cubic-bezier(0.16,1,0.3,1); }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+  /* Stagger children */
+  .fade-up:nth-child(2) { transition-delay: 0.08s; }
+  .fade-up:nth-child(3) { transition-delay: 0.16s; }
+  .fade-up:nth-child(4) { transition-delay: 0.24s; }
+  .fade-up:nth-child(5) { transition-delay: 0.32s; }
+  .fade-up:nth-child(6) { transition-delay: 0.40s; }
+
+  /* Shimmer on section labels */
+  .section-label {
+    background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent));
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s linear infinite;
+  }
+  @keyframes shimmer { 0%{background-position:0% center} 100%{background-position:200% center} }
+
+  /* Hero glow pulse */
+  @keyframes glow-pulse { 0%,100%{opacity:0.6; transform:translate(-50%,-60%) scale(1)} 50%{opacity:1; transform:translate(-50%,-60%) scale(1.15)} }
+  .hero-glow { animation: glow-pulse 5s ease-in-out infinite; }
+
+  /* Card shine effect */
+  .skill-card, .service-card, .project-card, .pricing-card, .stat-card {
+    overflow: hidden;
+    position: relative;
+  }
+  .skill-card::before, .service-card::before, .project-card::before, .stat-card::before {
+    content: '';
+    position: absolute;
+    top: -100%; left: -100%;
+    width: 60%; height: 200%;
+    background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.06) 50%, transparent 60%);
+    transition: left 0.6s ease;
+    pointer-events: none;
+  }
+  .skill-card:hover::before, .service-card:hover::before, .project-card:hover::before, .stat-card:hover::before {
+    left: 150%;
+  }
+
+  /* Timeline dot pulse */
+  .timeline-dot { animation: dot-pulse 2.5s ease-in-out infinite; }
+  @keyframes dot-pulse { 0%,100%{box-shadow:0 0 0 3px var(--accent-border)} 50%{box-shadow:0 0 0 7px transparent} }
+
+  /* Button ripple */
+  .btn-primary { position: relative; overflow: hidden; }
+  .btn-primary::after { content:''; position:absolute; inset:0; background: rgba(255,255,255,0.15); transform:scaleX(0); transform-origin:left; transition:transform 0.4s ease; }
+  .btn-primary:hover::after { transform:scaleX(1); }
+
+  /* Scroll reveal for section titles */
+  .section-title { transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.16,1,0.3,1); }
+
+  /* MOBILE */
+  .mobile-menu-btn { display: none; background: none; border: none; color: var(--text); font-size: 1.4rem; cursor: pointer; }
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.25rem; }
+    .nav-links, .nav-cta { display: none; }
+    .mobile-menu-btn { display: block; }
+    .hero-stats { gap: 1.5rem; flex-wrap: wrap; }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    section { padding: 4rem 1.25rem; }
+    .pricing-grid { grid-template-columns: 1fr; }
+    .whatsapp-float { bottom: 1.25rem; right: 1.25rem; }
+    .theme-toggle-wrap span { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div id="scroll-progress"></div>
+
+<!-- PARTICLES -->
+<canvas id="particles-canvas"></canvas>
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">MA.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <div class="theme-toggle-wrap">
+      <span>🌙</span>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"></button>
+    </div>
+    <a href="mailto:muhammadahmadk700@gmail.com" class="nav-cta">Let's Talk</a>
+    <button class="mobile-menu-btn" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-tag">
+      <span>Available for Projects</span>
+    </div>
+    <h1 class="hero-name">Muhammad <em>Ahmad</em></h1>
+    <p class="hero-title">SEO Link Building &amp; Guest Posting Specialist</p>
+    <p class="hero-desc">Helping businesses, startups, and agencies grow organically through high-quality do-follow backlinks, content writing, press releases, and white-hat SEO strategies that actually work.</p>
+    <div class="hero-btns">
+      <a href="#contact" class="btn-primary">Start a Project →</a>
+      <a href="https://www.linkedin.com/in/muhammadahmad-59409425a" target="_blank" class="btn-secondary">LinkedIn Profile ↗</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">4+</span>
+        <span class="stat-label">Years Experience</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">DR50+</span>
+        <span class="stat-label">Authority Sites</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">White-Hat</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- STATS COUNTER -->
+<section id="stats">
+  <div class="section-inner">
+    <p class="section-label fade-up">By the Numbers</p>
+    <div class="stats-grid">
+      <div class="stat-card fade-up">
+        <span class="stat-card-num" data-target="50" data-suffix="+">0</span>
+        <span class="stat-card-label">Clients Served</span>
+      </div>
+      <div class="stat-card fade-up">
+        <span class="stat-card-num" data-target="500" data-suffix="+">0</span>
+        <span class="stat-card-label">Backlinks Built</span>
+      </div>
+      <div class="stat-card fade-up">
+        <span class="stat-card-num" data-target="50" data-prefix="DR">0</span>
+        <span class="stat-card-label">Avg. Domain Rating</span>
+      </div>
+      <div class="stat-card fade-up">
+        <span class="stat-card-num" data-target="4" data-suffix="+ Yrs">0</span>
+        <span class="stat-card-label">Years Experience</span>
+      </div>
+      <div class="stat-card fade-up">
+        <span class="stat-card-num" data-target="100" data-suffix="%">0</span>
+        <span class="stat-card-label">White-Hat Only</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <p class="section-label fade-up">About</p>
+    <h2 class="section-title fade-up">Quality over <em>quantity</em>,<br>always.</h2>
+    <div class="about-grid">
+      <div class="about-text fade-up">
+        <p>I'm Muhammad Ahmad, an SEO specialist based in the United Kingdom, with over 4 years of hands-on experience in link building, content writing, guest posting, and organic growth strategy.</p>
+        <p>My approach is simple: no spammy links, no shortcuts. Only niche-relevant, high-authority backlinks (DR50+) with real organic traffic that build domain authority and drive sustainable results for your business.</p>
+        <p>Whether you're a startup looking to establish organic presence, an established brand scaling up, or an agency needing reliable white-label link building — I deliver strategies that bring leads, not just metrics.</p>
+      </div>
+      <div class="about-details">
+        <div class="detail-card fade-up">
+          <h4>What Clients Achieve</h4>
+          <ul class="results-list">
+            <li>Higher Google rankings for target keywords</li>
+            <li>Increased organic traffic month-over-month</li>
+            <li>Consistent inbound leads without paid ads</li>
+            <li>Improved domain authority and brand visibility</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <p class="section-label fade-up">Expertise</p>
+    <h2 class="section-title fade-up">Skills &amp; <em>Capabilities</em></h2>
+    <div class="skills-grid">
+      <div class="skill-card fade-up">
+        <div class="skill-icon">🔗</div>
+        <h3>Link Building</h3>
+        <div>
+          <span class="skill-tag">Manual Outreach</span>
+          <span class="skill-tag">Do-Follow Backlinks</span>
+          <span class="skill-tag">Niche Edits</span>
+          <span class="skill-tag">Backlink Audit</span>
+          <span class="skill-tag">Backlinks</span>
+          <span class="skill-tag">Anchor Strategy</span>
+        </div>
+      </div>
+      <div class="skill-card fade-up">
+        <div class="skill-icon">✍️</div>
+        <h3>Content Writing & Guest Posting</h3>
+        <div>
+          <span class="skill-tag">Guest Posts DR50+</span>
+          <span class="skill-tag">Content Writing</span>
+          <span class="skill-tag">Content Marketing</span>
+          <span class="skill-tag">Blogging</span>
+          <span class="skill-tag">Editorial Outreach</span>
+          <span class="skill-tag">Press Release</span>
+        </div>
+      </div>
+      <div class="skill-card fade-up">
+        <div class="skill-icon">📈</div>
+        <h3>SEO Strategy</h3>
+        <div>
+          <span class="skill-tag">White-Hat SEO</span>
+          <span class="skill-tag">On-Page SEO</span>
+          <span class="skill-tag">Organic Traffic Growth</span>
+          <span class="skill-tag">Keyword Research</span>
+          <span class="skill-tag">Competitor Analysis</span>
+          <span class="skill-tag">Rank Tracking</span>
+        </div>
+      </div>
+      <div class="skill-card fade-up">
+        <div class="skill-icon">📰</div>
+        <h3>Press Release & Publications</h3>
+        <div>
+          <span class="skill-tag">Press Release Writing</span>
+          <span class="skill-tag">News Distribution</span>
+          <span class="skill-tag">Media Outreach</span>
+          <span class="skill-tag">PR Publications</span>
+          <span class="skill-tag">Brand Mentions</span>
+        </div>
+      </div>
+      <div class="skill-card fade-up">
+        <div class="skill-icon">🛠️</div>
+        <h3>Tools & Platforms</h3>
+        <div>
+          <span class="skill-tag">Ahrefs</span>
+          <span class="skill-tag">SEMrush</span>
+          <span class="skill-tag">Moz</span>
+          <span class="skill-tag">Google Search Console</span>
+          <span class="skill-tag">Pitchbox</span>
+        </div>
+      </div>
+      <div class="skill-card fade-up">
+        <div class="skill-icon">🤝</div>
+        <h3>Outreach & Relations</h3>
+        <div>
+          <span class="skill-tag">Email Outreach</span>
+          <span class="skill-tag">Relationship Building</span>
+          <span class="skill-tag">Publisher Networks</span>
+          <span class="skill-tag">White-Label Services</span>
+          <span class="skill-tag">Client Reporting</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <p class="section-label fade-up">What I Do</p>
+    <h2 class="section-title fade-up">Services that drive <em>real</em> results</h2>
+    <div class="services-grid">
+      <div class="service-card fade-up">
+        <div class="service-num">01</div>
+        <h3>Do-Follow Backlinks</h3>
+        <p>Manual do-follow backlinks from real, niche-relevant websites with organic traffic. All niches covered — no PBNs, no spam, only links Google trusts and rewards.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">02</div>
+        <h3>Guest Post Campaigns</h3>
+        <p>Full-cycle guest posting on DR 50+ authority websites: prospecting, outreach, content writing, and placement — all managed end-to-end for maximum impact.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">03</div>
+        <h3>Press Release & Publications</h3>
+        <p>Professional press release writing and distribution to high-authority news sites and publications, building brand credibility and powerful editorial backlinks.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">04</div>
+        <h3>Content Writing</h3>
+        <p>SEO-optimised content writing for blogs, guest posts, and web pages. Well-researched, engaging articles that rank well and naturally attract backlinks over time.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">05</div>
+        <h3>Backlinks</h3>
+        <p>Specialised link building across all niches — tech, finance, health, real estate, e-commerce, SaaS, and more. Every link is contextually relevant to your industry.</p>
+      </div>
+      <div class="service-card fade-up">
+        <div class="service-num">06</div>
+        <h3>Agency White-Label</h3>
+        <p>Reliable white-label link building and content services for agencies — consistent quality, branded reporting, and scalable delivery you can resell with confidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <p class="section-label fade-up">Case Studies</p>
+    <h2 class="section-title fade-up">Real projects, <em>real results</em></h2>
+    <div class="projects-filter fade-up">
+      <button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
+      <button class="filter-btn" onclick="filterProjects('guest-post', this)">Guest Posting</button>
+      <button class="filter-btn" onclick="filterProjects('link-building', this)">Link Building</button>
+      <button class="filter-btn" onclick="filterProjects('seo', this)">SEO Strategy</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+      <div class="project-card fade-up" data-cat="guest-post">
+        <div class="project-top">
+          <span class="project-badge">Guest Post</span>
+          <span class="project-icon">✍️</span>
+        </div>
+        <h3>SaaS Brand — Authority Guest Posts</h3>
+        <p>Secured 15 guest posts on DR 70+ tech and marketing publications for a UK-based SaaS brand, building niche authority and improving keyword rankings within 60 days.</p>
+        <div class="project-tags">
+          <span class="project-tag">DR 70+</span>
+          <span class="project-tag">Tech Niche</span>
+          <span class="project-tag">15 Placements</span>
+        </div>
+        <div class="project-results">
+          <strong>Result</strong>
+          +42% organic traffic in 90 days, 8 keywords moved to page 1
+        </div>
+      </div>
+      <div class="project-card fade-up" data-cat="link-building">
+        <div class="project-top">
+          <span class="project-badge">Link Building</span>
+          <span class="project-icon">🔗</span>
+        </div>
+        <h3>E-Commerce Store — Manual Backlink Campaign</h3>
+        <p>Built 80+ manual do-follow backlinks for an e-commerce store in the health niche, using niche edits and editorial outreach on real, relevant websites.</p>
+        <div class="project-tags">
+          <span class="project-tag">Health Niche</span>
+          <span class="project-tag">Niche Edits</span>
+          <span class="project-tag">80+ Links</span>
+        </div>
+        <div class="project-results">
+          <strong>Result</strong>
+          Domain Authority grew from 12 to 28, rankings doubled
+        </div>
+      </div>
+      <div class="project-card fade-up" data-cat="seo">
+        <div class="project-top">
+          <span class="project-badge">SEO Strategy</span>
+          <span class="project-icon">📈</span>
+        </div>
+        <h3>Digital Agency — White-Label Link Building</h3>
+        <p>Delivered ongoing white-label link building for a US digital agency, managing monthly link quotas across 5 client niches with full reporting and zero manual penalty risk.</p>
+        <div class="project-tags">
+          <span class="project-tag">White-Label</span>
+          <span class="project-tag">5 Niches</span>
+          <span class="project-tag">Monthly Retainer</span>
+        </div>
+        <div class="project-results">
+          <strong>Result</strong>
+          Agency retained 100% client renewal rate for 12+ months
+        </div>
+      </div>
+      <div class="project-card fade-up" data-cat="guest-post">
+        <div class="project-top">
+          <span class="project-badge">Guest Post</span>
+          <span class="project-icon">🌐</span>
+        </div>
+        <h3>Finance Blog — High-DR Editorial Placements</h3>
+        <p>Placed 10 editorial guest posts on finance and investment websites with DR 65–85, creating highly contextual backlinks that drove referral traffic and rankings.</p>
+        <div class="project-tags">
+          <span class="project-tag">Finance Niche</span>
+          <span class="project-tag">DR 65–85</span>
+          <span class="project-tag">Editorial</span>
+        </div>
+        <div class="project-results">
+          <strong>Result</strong>
+          3x referral traffic, 5 target pages ranked top 5
+        </div>
+      </div>
+      <div class="project-card fade-up" data-cat="link-building">
+        <div class="project-top">
+          <span class="project-badge">Link Building</span>
+          <span class="project-icon">🏠</span>
+        </div>
+        <h3>Real Estate Website — Local Authority Links</h3>
+        <p>Executed a targeted link building campaign for a real estate client, focusing on local directories, industry blogs, and niche relevant sites to boost local SEO signals.</p>
+        <div class="project-tags">
+          <span class="project-tag">Real Estate</span>
+          <span class="project-tag">Local SEO</span>
+          <span class="project-tag">40+ Links</span>
+        </div>
+        <div class="project-results">
+          <strong>Result</strong>
+          Top 3 Google Maps ranking in target city within 4 months
+        </div>
+      </div>
+      <div class="project-card fade-up" data-cat="seo">
+        <div class="project-top">
+          <span class="project-badge">SEO Strategy</span>
+          <span class="project-icon">🔍</span>
+        </div>
+        <h3>Startup — Full Organic Growth Strategy</h3>
+        <p>Designed and executed a 6-month organic growth strategy for a B2B startup: keyword research, competitor gap analysis, link building roadmap, and content outreach.</p>
+        <div class="project-tags">
+          <span class="project-tag">B2B</span>
+          <span class="project-tag">6-Month Plan</span>
+          <span class="project-tag">Full SEO</span>
+        </div>
+        <div class="project-results">
+          <strong>Result</strong>
+          From 0 to 3,200 monthly organic visitors in 6 months
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section id="experience">
+  <div class="section-inner">
+    <p class="section-label fade-up">Background</p>
+    <h2 class="section-title fade-up">Professional <em>Experience</em></h2>
+    <div class="timeline">
+      <div class="timeline-item fade-up">
+        <div class="timeline-dot"></div>
+        <p class="timeline-date">Jan 2021 – Present · 4+ Years</p>
+        <h3 class="timeline-role">SEO Link Building, Content Writing & Guest Posting</h3>
+        <p class="timeline-company">weblinkbuilder.com · London, United Kingdom (Remote)</p>
+        <div class="timeline-desc">
+          <p>Led link building, content writing, and guest posting campaigns for a range of international clients, delivering high-quality do-follow backlinks on authority domains with DR 50+. Specialised in all-niche backlinks with real organic traffic, press release publications, and editorial placements. Managed end-to-end outreach pipelines, content creation, and placement reporting — consistently improving organic rankings and driving measurable traffic growth for clients worldwide.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<hr class="divider">
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <p class="section-label fade-up">FAQ</p>
+    <h2 class="section-title fade-up">Common <em>Questions</em></h2>
+    <div class="faq-list">
+      <div class="faq-item fade-up">
+        <button class="faq-q" onclick="toggleFaq(this)">What is link building and why does my business need it? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Link building is the process of getting other websites to link back to yours. Search engines like Google treat backlinks as "votes of confidence" — the more quality links you have, the higher you rank. Without a solid backlink profile, even great content won't rank well against competitors who invest in SEO.</div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" onclick="toggleFaq(this)">What makes your link building different from others? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">I focus exclusively on quality over quantity. Every link is manually outreached, niche-relevant, and placed on real websites with genuine traffic — no PBNs, no link farms, no automated tools. This white-hat approach means sustainable rankings that don't get penalized when Google updates its algorithm.</div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" onclick="toggleFaq(this)">How long does it take to see results? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">SEO is a long-term investment. Most clients start seeing noticeable movement in rankings within 60–90 days. Significant organic traffic growth typically happens within 3–6 months, depending on your niche competitiveness, current domain authority, and how consistently we build links.</div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" onclick="toggleFaq(this)">Do you offer white-label services for agencies? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Yes! I work with several digital agencies providing fully white-label link building. You get clean, branded reports you can send directly to your clients with your agency name. All communication stays confidential, and I act as a seamless extension of your team.</div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" onclick="toggleFaq(this)">What information do you need to get started? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">To get started I need your website URL, target keywords, niche/industry, and your goals (rankings, traffic, authority). From there I'll audit your backlink profile and suggest the best strategy. The whole onboarding process takes less than 24 hours after our initial chat.</div>
+      </div>
+      <div class="faq-item fade-up">
+        <button class="faq-q" onclick="toggleFaq(this)">Can I upgrade or change my package later? <span class="faq-arrow">+</span></button>
+        <div class="faq-a">Absolutely. All packages are month-to-month with no long-term contracts. You can upgrade, downgrade, or pause at any time. Many clients start with the Starter plan to test results and then move to Growth or Agency once they see the impact.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <p class="section-label fade-up">Get in Touch</p>
+    <h2 class="section-title fade-up">Ready to grow <em>organically</em>?</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p style="font-size:0.95rem; color:rgba(240,237,232,0.7); margin-bottom:1rem;" class="fade-up">Whether you need a full link building campaign, a guest post package, or just want to talk strategy — I'd love to hear from you.</p>
+        <div class="contact-item fade-up">
+          <div class="contact-icon">📧</div>
+          <div class="contact-item-text">
+            <strong>Email</strong>
+            <a href="mailto:muhammadahmadk700@gmail.com">muhammadahmadk700@gmail.com</a>
+          </div>
+        </div>
+        <div class="contact-item fade-up">
+          <div class="contact-icon">💼</div>
+          <div class="contact-item-text">
+            <strong>LinkedIn</strong>
+            <a href="https://www.linkedin.com/in/muhammadahmad-59409425a" target="_blank">linkedin.com/in/muhammadahmad-59409425a</a>
+          </div>
+        </div>
+        <div class="contact-item fade-up">
+          <div class="contact-icon">📍</div>
+          <div class="contact-item-text">
+            <strong>Location</strong>
+            London, United Kingdom
+          </div>
+        </div>
+        <div class="contact-item fade-up">
+          <div class="contact-icon">📞</div>
+          <div class="contact-item-text">
+            <strong>Phone / WhatsApp</strong>
+            <a href="tel:+447988523530">+44 7988 523530</a>
+          </div>
+        </div>
+        <div class="contact-item fade-up">
+          <div class="contact-icon">⏱️</div>
+          <div class="contact-item-text">
+            <strong>Response Time</strong>
+            Usually within 24 hours
+          </div>
+        </div>
+      </div>
+      <form class="contact-form fade-up" onsubmit="handleSubmit(event)">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="John Smith" required>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="john@company.com" required>
+        </div>
+        <div class="form-group">
+          <label>What do you need?</label>
+          <textarea rows="4" placeholder="Tell me about your project, goals, or any questions…" required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/447988523530" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <span>💬</span>
+  <span class="whatsapp-tooltip">Chat on WhatsApp</span>
+</a>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Muhammad Ahmad. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#hero">Back to top ↑</a>
+    <a href="mailto:muhammadahmadk700@gmail.com">Email</a>
+    <a href="https://www.linkedin.com/in/muhammadahmad-59409425a" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+<script>
+  // ===== THEME TOGGLE =====
+  const toggle = document.getElementById('themeToggle');
+  const saved = localStorage.getItem('theme') || 'light';
+  document.documentElement.setAttribute('data-theme', saved);
+  toggle.addEventListener('click', () => {
+    const curr = document.documentElement.getAttribute('data-theme');
+    const next = curr === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    localStorage.setItem('theme', next);
+  });
+
+  // ===== SCROLL PROGRESS BAR =====
+  window.addEventListener('scroll', () => {
+    const scrolled = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+    document.getElementById('scroll-progress').style.width = scrolled + '%';
+  });
+
+  // ===== CURSOR GLOW =====
+  const cursorGlow = document.getElementById('cursorGlow');
+  document.addEventListener('mousemove', e => {
+    cursorGlow.style.left = e.clientX + 'px';
+    cursorGlow.style.top = e.clientY + 'px';
+  });
+
+  // ===== FLOATING PARTICLES =====
+  const canvas = document.getElementById('particles-canvas');
+  const ctx = canvas.getContext('2d');
+  let particles = [];
+  function resizeCanvas() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  function getAccentColor() {
+    const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+    return dark ? '124,252,138' : '26,122,46';
+  }
+
+  class Particle {
+    constructor() { this.reset(); }
+    reset() {
+      this.x = Math.random() * canvas.width;
+      this.y = Math.random() * canvas.height;
+      this.size = Math.random() * 2 + 0.5;
+      this.speedX = (Math.random() - 0.5) * 0.4;
+      this.speedY = (Math.random() - 0.5) * 0.4;
+      this.opacity = Math.random() * 0.4 + 0.1;
+      this.life = 0;
+      this.maxLife = Math.random() * 200 + 100;
+    }
+    update() {
+      this.x += this.speedX; this.y += this.speedY; this.life++;
+      if (this.life > this.maxLife || this.x < 0 || this.x > canvas.width || this.y < 0 || this.y > canvas.height) this.reset();
+    }
+    draw() {
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(${getAccentColor()},${this.opacity})`;
+      ctx.fill();
+    }
+  }
+  for (let i = 0; i < 60; i++) particles.push(new Particle());
+
+  function animateParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => { p.update(); p.draw(); });
+    // Draw connections
+    particles.forEach((a, i) => {
+      particles.slice(i + 1).forEach(b => {
+        const dist = Math.hypot(a.x - b.x, a.y - b.y);
+        if (dist < 100) {
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y);
+          ctx.strokeStyle = `rgba(${getAccentColor()},${0.06 * (1 - dist / 100)})`;
+          ctx.lineWidth = 0.5;
+          ctx.stroke();
+        }
+      });
+    });
+    requestAnimationFrame(animateParticles);
+  }
+  animateParticles();
+
+  // ===== INTERSECTION OBSERVER (staggered fade-up) =====
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  // ===== ANIMATED STATS COUNTER =====
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const prefix = el.dataset.prefix || '';
+    let current = 0;
+    const duration = 1800;
+    const start = performance.now();
+    function tick(now) {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const ease = 1 - Math.pow(1 - progress, 3);
+      current = Math.floor(ease * target);
+      el.textContent = prefix + current + suffix;
+      if (progress < 1) requestAnimationFrame(tick);
+      else el.textContent = prefix + target + suffix;
+    }
+    requestAnimationFrame(tick);
+  }
+  const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.stat-card-num').forEach(animateCounter);
+        statsObserver.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.3 });
+  const statsSection = document.getElementById('stats');
+  if (statsSection) statsObserver.observe(statsSection);
+
+  // ===== PROJECT FILTER =====
+  function filterProjects(cat, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.project-card').forEach(card => {
+      const show = cat === 'all' || card.dataset.cat === cat;
+      card.style.opacity = '0';
+      card.style.transform = 'translateY(15px)';
+      setTimeout(() => {
+        card.style.display = show ? 'flex' : 'none';
+        if (show) {
+          setTimeout(() => { card.style.opacity = '1'; card.style.transform = 'translateY(0)'; card.style.transition = 'opacity 0.4s ease, transform 0.4s ease'; }, 20);
+        }
+      }, 200);
+    });
+  }
+
+  // ===== FAQ ACCORDION =====
+  function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // ===== HERO ENTRANCE =====
+  setTimeout(() => {
+    document.querySelectorAll('.hero-inner > *').forEach((el, i) => {
+      el.style.opacity = '0'; el.style.transform = 'translateY(24px)';
+      setTimeout(() => {
+        el.style.transition = 'opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1)';
+        el.style.opacity = '1'; el.style.transform = 'translateY(0)';
+      }, i * 130);
+    });
+  }, 100);
+
+  // ===== TYPING EFFECT =====
+  const titleEl = document.querySelector('.hero-title');
+  const titles = ['SEO Link Building & Guest Posting Specialist', 'Do-Follow Backlinks Expert', 'Organic Growth Strategist', 'Content Writing & Press Release Pro'];
+  let ti = 0, ci = 0, del = false;
+  function typeWriter() {
+    const t = titles[ti];
+    if (!del) {
+      titleEl.textContent = t.slice(0, ci++);
+      if (ci > t.length) { del = true; setTimeout(typeWriter, 2000); return; }
+    } else {
+      titleEl.textContent = t.slice(0, ci--);
+      if (ci < 0) { del = false; ti = (ti + 1) % titles.length; ci = 0; setTimeout(typeWriter, 500); return; }
+    }
+    setTimeout(typeWriter, del ? 35 : 60);
+  }
+  setTimeout(typeWriter, 1400);
+
+  // ===== FORM HANDLER =====
+  function handleSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = 'Message Sent ✓';
+    btn.style.background = 'var(--accent-light)';
+    btn.style.color = 'var(--accent)';
+    btn.style.border = '1px solid var(--accent-border)';
+    setTimeout(() => { btn.textContent = 'Send Message →'; btn.style = ''; e.target.reset(); }, 3000);
+  }
+
+  // ===== SMOOTH SCROLL =====
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  // ===== NAVBAR ACTIVE LINK HIGHLIGHT =====
+  const sections = document.querySelectorAll('section[id]');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) current = s.id; });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--accent)' : '';
+    });
+  });
+</script>
+</body>
+</html>
